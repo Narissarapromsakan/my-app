@@ -3,7 +3,7 @@ import Link from 'next/link';
 
 // ข้อมูลสำหรับ 7 บทเรียน
 const lessons = [
-  { id: 1, title: 'บทที่ 1: พื้นฐานการติดตั้งและกำหนดค่าเครือข่ายเบื้องต้น', path: '/lesson1' },
+  { id: 1, title: 'บทที่ 1: พื้นฐานการติดตั้งและกำหนดค่าเครือข่ายเบื้องต้น ', path: '/lesson1' },
   { id: 2, title: 'บทที่ 2: การกำหนดที่อยู่และการเชื่อมต่อ (Addressing and Connectivity)', path: '/lesson2' },
   { id: 3, title: 'บทที่ 3: การจัดการอุปกรณ์หลักและ VLAN', path: '/lesson3' },
   { id: 4, title: 'บทที่ 4: บริการเครือข่าย (Network Services)', path: '/lesson4' },
